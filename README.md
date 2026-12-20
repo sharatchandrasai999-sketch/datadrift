@@ -1,5 +1,7 @@
 # DataDrift
 
+[![CI](https://github.com/sharatchandrasai999-sketch/datadrift/actions/workflows/ci.yml/badge.svg)](https://github.com/sharatchandrasai999-sketch/datadrift/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/github/license/sharatchandrasai999-sketch/datadrift)
+
 Compare two CSVs and report schema changes and numeric drift.
 
 ## What it does
